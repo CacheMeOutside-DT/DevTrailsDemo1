@@ -408,7 +408,7 @@ gigshield/
 
 ## Demo Video
 
-> 📹 [Link to be added — 2-minute walkthrough video]
+https://drive.google.com/file/d/1FlkcfdBvSvGOHDnQs9K8a5vWXxGHqFk3/view?usp=sharing
 
 The video covers:
 1. The problem (30s) — real income loss scenario for a Swiggy partner
