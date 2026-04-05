@@ -1,0 +1,91 @@
+<app-navbar></app-navbar>
+
+<section style="padding:140px 60px 100px; background:var(--bg); min-height:100vh;">
+  <div class="section-label">Admin Control Center</div>
+  <h2 class="section-title">GigShield system dashboard.</h2>
+  <p class="section-sub">
+    Monitor active policies, live triggers, payouts, and fraud signals across all covered zones.
+  </p>
+
+  <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-bottom:40px;">
+    <div class="stat-card" style="text-align:left;">
+      <div class="stat-value">12,491</div>
+      <div class="stat-label">Active Policies</div>
+    </div>
+    <div class="stat-card" style="text-align:left;">
+      <div class="stat-value">₹3.2L</div>
+      <div class="stat-label">Payout Today</div>
+    </div>
+    <div class="stat-card" style="text-align:left;">
+      <div class="stat-value">18</div>
+      <div class="stat-label">Avg Fraud Score</div>
+    </div>
+    <div class="stat-card" style="text-align:left;">
+      <div class="stat-value">06</div>
+      <div class="stat-label">Live Trigger Zones</div>
+    </div>
+  </div>
+
+  <div style="display:grid; grid-template-columns:1.2fr 0.8fr; gap:24px;">
+    <div style="background:var(--bg2); border:1px solid var(--border); padding:28px;">
+      <div class="section-label" style="margin-bottom:12px;">Live Events</div>
+      <h3 style="font-family:'Syne',sans-serif; font-size:28px; margin-bottom:20px;">Current platform activity</h3>
+
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <div style="background:var(--bg3); border:1px solid var(--border); padding:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong>Rajajinagar Rain Trigger</strong>
+            <span style="color:var(--green); font-family:'Space Mono', monospace; font-size:11px;">ACTIVE</span>
+          </div>
+          <div style="color:var(--text-muted); font-size:14px;">142 policies under evaluation · IMD + OWM confirmed</div>
+        </div>
+
+        <div style="background:var(--bg3); border:1px solid var(--border); padding:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong>Swiggy Platform Outage</strong>
+            <span style="color:var(--orange); font-family:'Space Mono', monospace; font-size:11px;">MONITORING</span>
+          </div>
+          <div style="color:var(--text-muted); font-size:14px;">847 workers impacted · outage signal spike detected</div>
+        </div>
+
+        <div style="background:var(--bg3); border:1px solid var(--border); padding:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+            <strong>Delhi AQI Severe Band</strong>
+            <span style="color:var(--red); font-family:'Space Mono', monospace; font-size:11px;">HIGH RISK</span>
+          </div>
+          <div style="color:var(--text-muted); font-size:14px;">AQI 347 · outdoor advisory active across covered zones</div>
+        </div>
+      </div>
+    </div>
+
+    <div style="background:var(--bg2); border:1px solid var(--border); padding:28px;">
+      <div class="section-label" style="margin-bottom:12px;">Fraud Engine</div>
+      <h3 style="font-family:'Syne',sans-serif; font-size:28px; margin-bottom:20px;">Verification snapshot</h3>
+
+      <div class="frs-display" style="padding:24px;">
+        <div class="frs-label">SYSTEM FRS</div>
+        <div class="frs-score">18</div>
+        <div class="frs-status">✓ LOW RISK · AUTO-APPROVE</div>
+
+        <div class="frs-breakdown">
+          <div class="frs-row">
+            <div class="frs-row-label">Movement Physics</div>
+            <div class="frs-row-val pass">✓ NORMAL</div>
+          </div>
+          <div class="frs-row">
+            <div class="frs-row-label">Cell Tower Match</div>
+            <div class="frs-row-val pass">✓ VERIFIED</div>
+          </div>
+          <div class="frs-row">
+            <div class="frs-row-label">Cluster Detection</div>
+            <div class="frs-row-val pass">✓ NONE</div>
+          </div>
+          <div class="frs-row">
+            <div class="frs-row-label">Baseline Deviation</div>
+            <div class="frs-row-val flag">▲ MINOR</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
